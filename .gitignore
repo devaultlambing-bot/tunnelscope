@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.codex/
+.env
+.env.*
+*.log
+tunnelscope-*.zip
+TunnelScope-source.zip
+reports/
+dist/
+build/
+*.egg-info/

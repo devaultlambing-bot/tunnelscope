@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tunnelscope"
+version = "0.3.0"
+description = "Explainable HTTP network latency diagnostics and direct-vs-proxy comparisons"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+tunnelscope = "tunnelscope.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tunnelscope*"]
