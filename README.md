@@ -76,25 +76,3 @@ python -m tunnelscope --url https://www.bilibili.com/ --samples 5 --proxy http:/
 ```powershell
 python -m unittest discover -s tests -v
 ```
-
-## 第一次推送到 GitHub
-
-先在 GitHub 创建空仓库 `tunnelscope`。创建时把 README、许可证和 `.gitignore` 留空。然后在 VS Code 中打开解压后的 `TunnelScope` 文件夹，打开终端逐行执行：
-
-```powershell
-git --version
-git init -b main
-git config user.name "你的名字"
-git config user.email "你的 GitHub 邮箱或 noreply 邮箱"
-git add .
-git status
-git commit -m "Add TunnelScope network diagnostics"
-git remote add origin https://github.com/YOUR-USERNAME/tunnelscope.git
-git push -u origin main
-```
-
-把示例里的姓名、邮箱和仓库地址换成你自己的。推送时如果弹出 GitHub 登录窗口，按提示登录。通过 `git clone` 下载的项目已有 Git 仓库，可以跳过 `git init`。
-
-`git add` 把改动加入待提交清单，`git commit` 在电脑上保存这个版本，`git push` 把提交发到 GitHub。以后每次改代码，先用 `git status` 查看，再执行 `git add`、`git commit` 和 `git push`。
-
-[GitHub 官方上传教程](https://docs.github.com/zh/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
