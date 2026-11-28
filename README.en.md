@@ -66,25 +66,3 @@ For example, if total median time rises from 135 ms to 340 ms and first-byte wai
 ```sh
 python -m unittest discover -s tests -v
 ```
-
-## First GitHub push
-
-Create an empty repository on GitHub named `tunnelscope`. Leave README, license and .gitignore unselected when creating it. If you downloaded and extracted the source ZIP, open the project folder in VS Code, start a terminal there, and run:
-
-```sh
-git --version
-git init -b main
-git config user.name "Your Name"
-git config user.email "Your GitHub account email or GitHub noreply address"
-git add .
-git status
-git commit -m "Add TunnelScope network diagnostics"
-git remote add origin https://github.com/YOUR-USERNAME/tunnelscope.git
-git push -u origin main
-```
-
-Replace the name, email, and remote URL before running their respective commands. Complete GitHub sign-in if prompted. If you cloned an existing repository, Git is already initialized.
-
-`git add` stages the files, `git commit` saves a local version, and `git push` sends it to GitHub. For later edits, run `git status`, `git add`, `git commit`, and `git push`.
-
-[GitHub guide for uploading local code](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
